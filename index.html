@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumora Studio | Design that glows</title>
+<style>
+  :root{--bg:#0b0b16;--card:#15152a;--text:#f2f1fa;--muted:#a5a3c2;--a:#8b5cf6;--b:#ec4899;--c:#22d3ee;--line:rgba(255,255,255,.09)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1100px,92%);margin:auto}
+  .grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  header{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(11,11,22,.7);border-bottom:1px solid var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  .logo{font-size:1.4rem;font-weight:800}
+  .links{display:flex;gap:28px;color:var(--muted)}
+  .links a:hover{color:var(--text)}
+
+  .hero{position:relative;text-align:center;padding:130px 0 110px}
+  .blob{position:absolute;width:380px;height:380px;border-radius:50%;filter:blur(100px);opacity:.4;z-index:-1;animation:float 9s ease-in-out infinite alternate}
+  .blob.one{background:var(--a);top:0;left:-80px}
+  .blob.two{background:var(--b);bottom:0;right:-80px;animation-delay:-4s}
+  @keyframes float{to{transform:translate(50px,40px) scale(1.15)}}
+  h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.1;letter-spacing:-.03em;margin-bottom:22px}
+  .hero p{color:var(--muted);font-size:1.15rem;max-width:560px;margin:0 auto 36px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:50px;font-weight:600;margin:6px;transition:transform .25s,box-shadow .25s}
+  .primary{background:linear-gradient(90deg,var(--a),var(--b))}
+  .ghost{border:1px solid var(--line)}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(139,92,246,.35)}
+
+  section{padding:80px 0}
+  h2{font-size:clamp(1.8rem,4vw,2.6rem);text-align:center;margin-bottom:44px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;transition:transform .3s,border-color .3s}
+  .card:hover{transform:translateY(-8px);border-color:var(--a)}
+  .icon{font-size:2.2rem;margin-bottom:14px}
+  .card p{color:var(--muted)}
+
+  .work{height:230px;border-radius:20px;display:flex;align-items:flex-end;padding:22px;font-weight:700;font-size:1.2rem;transition:transform .3s}
+  .work:hover{transform:scale(1.03)}
+  .w1{background:linear-gradient(135deg,#6d28d9,#db2777)}
+  .w2{background:linear-gradient(135deg,#0e7490,#4338ca)}
+  .w3{background:linear-gradient(135deg,#c2410c,#be185d)}
+
+  .cta{text-align:center;background:linear-gradient(135deg,rgba(139,92,246,.2),rgba(34,211,238,.12));border:1px solid var(--line);border-radius:28px;padding:64px 24px}
+  .cta h2{margin-bottom:12px}
+  .cta p{color:var(--muted);margin-bottom:24px}
+  footer{text-align:center;color:var(--muted);padding:36px 0;border-top:1px solid var(--line)}
+
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+  .reveal.show{opacity:1;transform:none}
+  @media(max-width:600px){.links{gap:14px;font-size:.9rem}.hero{padding:80px 0 70px}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#" class="logo grad">Lumora</a>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <h1>We design things<br>that <span class="grad">glow.</span></h1>
+    <p>A small creative studio building bold websites, brands and digital experiences people remember.</p>
+    <a href="#contact" class="btn primary">Start a project</a>
+    <a href="#work" class="btn ghost">See our work</a>
+  </div>
+
+  <section id="services" class="wrap">
+    <h2>What we <span class="grad">do</span></h2>
+    <div class="grid">
+      <div class="card reveal"><div class="icon">🎨</div><h3>Brand identity</h3><p>Logos, colors and type that give your idea a clear voice.</p></div>
+      <div class="card reveal"><div class="icon">💻</div><h3>Web design</h3><p>Fast, responsive sites that look sharp on every screen.</p></div>
+      <div class="card reveal"><div class="icon">🚀</div><h3>Launch support</h3><p>Everything you need to get online and keep growing.</p></div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <h2>Sample <span class="grad">projects</span></h2>
+    <div class="grid">
+      <div class="work w1 reveal">Aurora App</div>
+      <div class="work w2 reveal">Tidewater Brand</div>
+      <div class="work w3 reveal">Ember Store</div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="cta reveal">
+      <h2>Have an idea?</h2>
+      <p>Tell us about it and let's make it shine.</p>
+      <a href="mailto:hello@example.com" class="btn primary">Say hello</a>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Lumora Studio</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); }
+    }), { threshold: 0.15 });
+    items.forEach(el => io.observe(el));
+  } else {
+    items.forEach(el => el.classList.add('show'));
+  }
+</script>
+</body>
+</html>
