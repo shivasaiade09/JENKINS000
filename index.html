@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CloudNest | Simple Cloud Solutions</title>
+
+    <title>With Love ❤️</title>
 
     <style>
         * {
@@ -13,124 +14,200 @@
             box-sizing: border-box;
         }
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #f7f8fa;
-            color: #222;
-            line-height: 1.6;
+        html {
+            scroll-behavior: smooth;
         }
 
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #fff7f8;
+            color: #3d2025;
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+
         header {
-            background: #ffffff;
-            border-bottom: 1px solid #e5e7eb;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
             padding: 18px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            background: rgba(255, 247, 248, 0.94);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #f4d9de;
+            z-index: 1000;
         }
 
         .logo {
             font-size: 22px;
             font-weight: bold;
-            color: #1f2937;
+            color: #b8325a;
         }
 
         nav a {
             text-decoration: none;
-            color: #555;
+            color: #68434b;
             margin-left: 25px;
             font-size: 15px;
         }
 
         nav a:hover {
-            color: #111;
+            color: #c93662;
         }
 
+        /* Hero */
+
         .hero {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 90px 25px;
+            min-height: 100vh;
             display: flex;
+            justify-content: center;
             align-items: center;
-            justify-content: space-between;
-            gap: 50px;
+            text-align: center;
+            padding: 100px 25px 60px;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 20% 20%, #ffe0e7 0, transparent 25%),
+                radial-gradient(circle at 80% 70%, #ffd5df 0, transparent 28%),
+                #fff7f8;
         }
 
         .hero-content {
-            max-width: 600px;
+            max-width: 800px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .heart {
+            font-size: 75px;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+            margin-bottom: 15px;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            15% {
+                transform: scale(1.15);
+            }
+
+            30% {
+                transform: scale(1);
+            }
+
+            45% {
+                transform: scale(1.12);
+            }
         }
 
         .hero h1 {
-            font-size: 48px;
+            font-size: 58px;
+            color: #9f294e;
             line-height: 1.15;
             margin-bottom: 20px;
-            color: #111827;
+        }
+
+        .hero h1 span {
+            color: #d43c67;
         }
 
         .hero p {
-            font-size: 18px;
-            color: #667085;
-            margin-bottom: 30px;
+            max-width: 650px;
+            margin: auto;
+            font-size: 19px;
+            color: #704d55;
         }
 
         .button {
             display: inline-block;
-            background: #2563eb;
+            margin-top: 30px;
+            padding: 13px 28px;
+            border-radius: 30px;
+            background: #c93662;
             color: white;
-            padding: 13px 22px;
-            border-radius: 6px;
             text-decoration: none;
-            font-size: 15px;
+            box-shadow: 0 8px 20px rgba(201, 54, 98, 0.25);
+            transition: 0.3s;
         }
 
         .button:hover {
-            background: #1d4ed8;
+            transform: translateY(-3px);
+            background: #a92b50;
         }
 
-        .hero-box {
-            width: 320px;
-            height: 260px;
-            background: #111827;
-            border-radius: 12px;
-            padding: 25px;
-            color: #d1d5db;
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        /* Floating hearts */
+
+        .floating-heart {
+            position: absolute;
+            font-size: 25px;
+            opacity: 0.45;
+            animation: float 7s infinite ease-in-out;
         }
 
-        .terminal-title {
-            color: #ffffff;
-            margin-bottom: 20px;
-            font-weight: bold;
+        .heart-one {
+            left: 10%;
+            top: 25%;
         }
 
-        .terminal-line {
-            margin: 12px 0;
-            font-family: monospace;
-            font-size: 14px;
+        .heart-two {
+            right: 12%;
+            top: 20%;
+            animation-delay: 2s;
         }
 
-        .features {
-            background: #ffffff;
-            padding: 70px 8%;
+        .heart-three {
+            left: 18%;
+            bottom: 15%;
+            animation-delay: 1s;
+        }
+
+        .heart-four {
+            right: 20%;
+            bottom: 18%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-25px);
+            }
+        }
+
+        /* Feelings */
+
+        .feelings {
+            padding: 90px 8%;
+            background: white;
         }
 
         .section-title {
             text-align: center;
-            margin-bottom: 45px;
+            margin-bottom: 50px;
         }
 
         .section-title h2 {
-            font-size: 32px;
-            color: #111827;
+            font-size: 38px;
+            color: #9f294e;
             margin-bottom: 10px;
         }
 
         .section-title p {
-            color: #667085;
+            color: #805b64;
         }
 
         .cards {
-            max-width: 1100px;
+            max-width: 1050px;
             margin: auto;
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -138,72 +215,138 @@
         }
 
         .card {
-            padding: 30px;
-            border: 1px solid #e5e7eb;
-            border-radius: 10px;
-            background: #ffffff;
-        }
-
-        .card h3 {
-            margin-bottom: 12px;
-            color: #1f2937;
-        }
-
-        .card p {
-            color: #667085;
-            font-size: 15px;
-        }
-
-        .about {
-            max-width: 900px;
-            margin: auto;
-            padding: 70px 25px;
+            padding: 35px 25px;
             text-align: center;
+            background: #fff7f8;
+            border: 1px solid #f3d9df;
+            border-radius: 18px;
+            transition: 0.3s;
         }
 
-        .about h2 {
-            font-size: 30px;
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(120, 40, 60, 0.1);
+        }
+
+        .card-icon {
+            font-size: 42px;
             margin-bottom: 15px;
         }
 
-        .about p {
-            color: #667085;
+        .card h3 {
+            color: #a52d51;
+            margin-bottom: 10px;
+            font-size: 22px;
         }
 
-        footer {
-            background: #111827;
-            color: #cbd5e1;
+        .card p {
+            color: #76565e;
+            font-size: 15px;
+        }
+
+        /* Quote */
+
+        .quote-section {
+            padding: 100px 25px;
             text-align: center;
-            padding: 25px;
+            background: #fce8ed;
+        }
+
+        .quote {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .quote-mark {
+            font-size: 60px;
+            color: #c93662;
+        }
+
+        .quote p {
+            font-size: 29px;
+            font-style: italic;
+            color: #682d3c;
+            line-height: 1.5;
+        }
+
+        .quote small {
+            display: block;
+            margin-top: 20px;
+            color: #8b5965;
+        }
+
+        /* Letter */
+
+        .letter {
+            max-width: 800px;
+            margin: auto;
+            padding: 90px 25px;
+            text-align: center;
+        }
+
+        .letter h2 {
+            color: #9f294e;
+            font-size: 36px;
+            margin-bottom: 25px;
+        }
+
+        .letter-box {
+            padding: 35px;
+            background: white;
+            border-radius: 15px;
+            border: 1px solid #f0d6dc;
+            box-shadow: 0 12px 30px rgba(100, 30, 50, 0.07);
+        }
+
+        .letter-box p {
+            color: #684850;
+            font-size: 17px;
+        }
+
+        .signature {
+            margin-top: 25px;
+            color: #c93662;
+            font-size: 22px;
+            font-style: italic;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 28px;
+            background: #3d2025;
+            color: #f8dfe5;
             font-size: 14px;
         }
 
+        /* Responsive */
+
         @media (max-width: 800px) {
+
             header {
-                padding: 18px 5%;
+                padding: 16px 5%;
             }
 
             nav a {
-                margin-left: 12px;
-            }
-
-            .hero {
-                flex-direction: column;
-                padding: 60px 25px;
-                text-align: center;
+                margin-left: 10px;
+                font-size: 13px;
             }
 
             .hero h1 {
-                font-size: 38px;
+                font-size: 42px;
             }
 
-            .hero-box {
-                width: 100%;
-                max-width: 350px;
+            .hero p {
+                font-size: 17px;
             }
 
             .cards {
                 grid-template-columns: 1fr;
+            }
+
+            .quote p {
+                font-size: 23px;
             }
         }
     </style>
@@ -211,111 +354,190 @@
 
 <body>
 
+    <!-- Navigation -->
+
     <header>
-        <div class="logo">CloudNest</div>
+
+        <div class="logo">
+            With Love ❤️
+        </div>
 
         <nav>
             <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#about">About</a>
+            <a href="#feelings">Feelings</a>
+            <a href="#letter">Letter</a>
         </nav>
+
     </header>
 
-    <main>
 
-        <section class="hero" id="home">
+    <!-- Hero -->
 
-            <div class="hero-content">
-                <h1>Simple cloud solutions for growing teams.</h1>
+    <section class="hero" id="home">
 
-                <p>
-                    CloudNest helps teams build, deploy and maintain
-                    reliable applications with simple and practical
-                    cloud technologies.
-                </p>
+        <span class="floating-heart heart-one">♡</span>
+        <span class="floating-heart heart-two">♥</span>
+        <span class="floating-heart heart-three">♡</span>
+        <span class="floating-heart heart-four">♥</span>
 
-                <a href="#services" class="button">
-                    Explore Services
-                </a>
+        <div class="hero-content">
+
+            <div class="heart">
+                ❤️
             </div>
 
-            <div class="hero-box">
-                <div class="terminal-title">
-                    Deployment Status
-                </div>
-
-                <div class="terminal-line">
-                    $ git push origin main
-                </div>
-
-                <div class="terminal-line">
-                    ✓ Build successful
-                </div>
-
-                <div class="terminal-line">
-                    ✓ Deployment complete
-                </div>
-
-                <div class="terminal-line">
-                    ✓ Application online
-                </div>
-            </div>
-
-        </section>
-
-        <section class="features" id="services">
-
-            <div class="section-title">
-                <h2>What we do</h2>
-                <p>Practical solutions designed for modern applications.</p>
-            </div>
-
-            <div class="cards">
-
-                <div class="card">
-                    <h3>Cloud Infrastructure</h3>
-                    <p>
-                        Reliable infrastructure designed to support
-                        applications as they grow.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Automated Deployment</h3>
-                    <p>
-                        Automated CI/CD workflows help teams release
-                        changes faster and more consistently.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Monitoring</h3>
-                    <p>
-                        Keep applications healthy with simple monitoring,
-                        logging and operational practices.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <section class="about" id="about">
-
-            <h2>Built for simplicity</h2>
+            <h1>
+                Some feelings are
+                <span>meant to stay.</span>
+            </h1>
 
             <p>
-                We believe cloud infrastructure should be easy to
-                understand, maintain and improve. Our approach focuses
-                on automation, reliability and clean engineering practices.
+                Love is not just a word.
+                It is the little moments, the quiet smiles,
+                the memories we keep and the people who make
+                ordinary days feel special.
             </p>
 
-        </section>
+            <a href="#feelings" class="button">
+                Explore Feelings
+            </a>
 
-    </main>
+        </div>
+
+    </section>
+
+
+    <!-- Feelings -->
+
+    <section class="feelings" id="feelings">
+
+        <div class="section-title">
+
+            <h2>What Love Feels Like</h2>
+
+            <p>
+                Sometimes the smallest things carry the biggest feelings.
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="card-icon">
+                    😊
+                </div>
+
+                <h3>Happiness</h3>
+
+                <p>
+                    When simply seeing someone smile can
+                    make your entire day a little brighter.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🤝
+                </div>
+
+                <h3>Trust</h3>
+
+                <p>
+                    Knowing that someone will stay beside you
+                    even when life doesn't go as planned.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    ❤️
+                </div>
+
+                <h3>Care</h3>
+
+                <p>
+                    Remembering the little things because
+                    someone's happiness matters to you.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Quote -->
+
+    <section class="quote-section">
+
+        <div class="quote">
+
+            <div class="quote-mark">
+                “
+            </div>
+
+            <p>
+                The most beautiful relationships are built
+                from little conversations, honest hearts,
+                quiet understanding and countless memories.
+            </p>
+
+            <small>
+                — A thought from the heart
+            </small>
+
+        </div>
+
+    </section>
+
+
+    <!-- Letter -->
+
+    <section class="letter" id="letter">
+
+        <h2>A Little Note ❤️</h2>
+
+        <div class="letter-box">
+
+            <p>
+                To the person who brings a little more meaning
+                to ordinary days:
+            </p>
+
+            <br>
+
+            <p>
+                Thank you for the conversations, the laughter,
+                the memories and even the quiet moments.
+                Some people enter our lives and leave behind
+                something beautiful that words cannot completely explain.
+            </p>
+
+            <p class="signature">
+                With love, always ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
 
     <footer>
-        © 2026 CloudNest. Built with simple web technologies.
+
+        Made with ❤️ and a little bit of HTML & CSS
+
     </footer>
 
 </body>
