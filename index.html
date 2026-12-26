@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 10-A | Our Class Website</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; color: #222; background: #f5f7fb; }
+  nav { position: sticky; top: 0; background: #1e3a8a; padding: 12px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+  nav a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+  nav a:hover, nav a:focus { background: #3b5bdb; }
+  header { background: linear-gradient(135deg, #3b5bdb, #1e3a8a); color: #fff; text-align: center; padding: 70px 20px; }
+  header h1 { font-size: 2.4rem; }
+  section { max-width: 900px; margin: 0 auto; padding: 50px 20px; scroll-margin-top: 90px; }
+  h2 { color: #1e3a8a; margin-bottom: 20px; border-bottom: 3px solid #3b5bdb; display: inline-block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: #fff; text-align: center; }
+  th, td { border: 1px solid #d5dbea; padding: 10px; }
+  th { background: #1e3a8a; color: #fff; }
+  ul { padding-left: 20px; }
+  footer { background: #1e3a8a; color: #fff; text-align: center; padding: 20px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#teachers">Teachers</a>
+  <a href="#students">Students</a>
+  <a href="#timetable">Timetable</a>
+  <a href="#notices">Notices</a>
+  <a href="#gallery">Activities</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Welcome to Class 10-A</h1>
+  <p>Your School Name &bull; Session 2026&ndash;27</p>
+  <p><em>Learn together, grow together.</em></p>
+</header>
+
+<section id="about">
+  <h2>About Our Class</h2>
+  <p>We are a friendly class of students who love learning, sports and creativity. This website shares our timetable, notices and activities.</p>
+</section>
+
+<section id="teachers">
+  <h2>Our Teachers</h2>
+  <div class="grid">
+    <div class="card"><h3>Teacher Name</h3><p>Class Teacher &ndash; Mathematics</p></div>
+    <div class="card"><h3>Teacher Name</h3><p>Science</p></div>
+    <div class="card"><h3>Teacher Name</h3><p>English</p></div>
+    <div class="card"><h3>Teacher Name</h3><p>Social Science</p></div>
+  </div>
+</section>
+
+<section id="students">
+  <h2>Class Leaders</h2>
+  <div class="grid">
+    <div class="card"><h3>Student Name</h3><p>Class Monitor</p></div>
+    <div class="card"><h3>Student Name</h3><p>Assistant Monitor</p></div>
+    <div class="card"><h3>Student Name</h3><p>Sports Captain</p></div>
+  </div>
+</section>
+
+<section id="timetable">
+  <h2>Weekly Timetable</h2>
+  <div class="table-wrap">
+    <table>
+      <tr><th>Day</th><th>Period 1</th><th>Period 2</th><th>Period 3</th><th>Period 4</th></tr>
+      <tr><td>Monday</td><td>Maths</td><td>English</td><td>Science</td><td>Hindi</td></tr>
+      <tr><td>Tuesday</td><td>Science</td><td>Maths</td><td>Social Sc.</td><td>Computer</td></tr>
+      <tr><td>Wednesday</td><td>English</td><td>Hindi</td><td>Maths</td><td>Sports</td></tr>
+      <tr><td>Thursday</td><td>Maths</td><td>Science</td><td>English</td><td>Art</td></tr>
+      <tr><td>Friday</td><td>Social Sc.</td><td>Maths</td><td>Computer</td><td>Science</td></tr>
+      <tr><td>Saturday</td><td>Hindi</td><td>English</td><td>Library</td><td>Activity</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="notices">
+  <h2>Notice Board</h2>
+  <div class="card">
+    <ul>
+      <li>Unit test dates will be announced soon.</li>
+      <li>Submit your science projects to your teacher on time.</li>
+      <li>Wear the correct uniform every day.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Class Activities</h2>
+  <div class="grid">
+    <div class="card"><h3>&#127942; Sports Day</h3><p>Races, team games and lots of cheering.</p></div>
+    <div class="card"><h3>&#128300; Science Fair</h3><p>Showing our models and experiments.</p></div>
+    <div class="card"><h3>&#127912; Art &amp; Culture</h3><p>Drawing, dance and music events.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="card">
+    <p><strong>School:</strong>CMR Technical Campus, Hyderabad</p>
+    <p><strong>Address:</strong>Hyderabad, Kompally</p>
+    <p><strong>Email:</strong>shiavanuh@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Class 10-A. Made by our class.</p>
+</footer>
+
+</body>
+</html>
